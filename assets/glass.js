@@ -1,0 +1,21 @@
+import * as THREE from './three.module.js';
+const host=document.querySelector('#glass-scene');
+try{
+const renderer=new THREE.WebGLRenderer({alpha:true,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.setClearColor(0,0);renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.25;host.appendChild(renderer.domElement);host.classList.add('webgl-ready');
+const scene=new THREE.Scene();const camera=new THREE.PerspectiveCamera(36,1,.1,100);camera.position.set(0,.6,8);camera.lookAt(0,0,0);
+const light=new THREE.HemisphereLight(0xffecf7,0x632f59,3);scene.add(light);
+for(const [x,y,z,power,color] of [[-4,4,3,70,0xffeaf8],[4,2,-2,80,0xffd8ec],[0,6,0,45,0xffffff]]){const l=new THREE.PointLight(color,power,30);l.position.set(x,y,z);scene.add(l)}
+// Environment is rendered from a studio of light panels so the glass has true reflected highlights.
+const studio=new THREE.Scene();studio.background=new THREE.Color(0xc896b6);
+for(const [x,y,z,w,h,color] of [[-4,2,0,2,8,0xfff4ff],[3,3,-3,3,7,0xffffff],[0,5,1,7,2,0xffdbea]]){const panel=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color,side:THREE.DoubleSide}));panel.position.set(x,y,z);panel.lookAt(0,0,0);studio.add(panel)}
+const pmrem=new THREE.PMREMGenerator(renderer);const env=pmrem.fromScene(studio,.04);scene.environment=env.texture;
+const glass=new THREE.MeshPhysicalMaterial({color:0xf3b8d7,metalness:.12,roughness:.025,transmission:1,thickness:1.1,ior:1.45,transparent:true,opacity:.87,clearcoat:1,clearcoatRoughness:.05,side:THREE.DoubleSide,envMapIntensity:2.1});
+const group=new THREE.Group();scene.add(group);
+function pebble(sx,sy,sz,x,y,z,rz){const geo=new THREE.SphereGeometry(1,80,56);const pos=geo.attributes.position;for(let i=0;i<pos.count;i++){const px=pos.getX(i),py=pos.getY(i),pz=pos.getZ(i);const f=1+.075*Math.sin(3*py+px)+.035*Math.cos(4*px);pos.setXYZ(i,px*f,py*f,pz*f)}geo.computeVertexNormals();const mesh=new THREE.Mesh(geo,glass);mesh.scale.set(sx,sy,sz);mesh.position.set(x,y,z);mesh.rotation.z=rz;group.add(mesh);const edge=new THREE.LineSegments(new THREE.EdgesGeometry(geo,23),new THREE.LineBasicMaterial({color:0xffe7f5,transparent:true,opacity:.15}));mesh.add(edge);return mesh}
+const a=pebble(1.25,1.8,.37,-1.05,.15,-.25,-.37),b=pebble(1.18,1.24,.42,.73,-.39,.35,.39);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(40,40),new THREE.MeshPhysicalMaterial({color:0xd19bb8,metalness:.28,roughness:.16,transparent:true,opacity:.32}));floor.rotation.x=-Math.PI/2;floor.position.y=-1.65;/* transparent floor omitted to keep the background seamless */
+const shadow=document.createElement('canvas');shadow.width=256;shadow.height=256;const ctx=shadow.getContext('2d'),g=ctx.createRadialGradient(128,128,10,128,128,125);g.addColorStop(0,'rgba(73,17,57,0.30)');g.addColorStop(1,'rgba(73,17,57,0)');ctx.fillStyle=g;ctx.fillRect(0,0,256,256);const sh=new THREE.Mesh(new THREE.PlaneGeometry(5.5,2.5),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(shadow),transparent:true,depthWrite:false}));sh.rotation.x=-Math.PI/2;sh.position.set(0,-1.63,0);scene.add(sh);
+function resize(){const w=host.clientWidth,h=host.clientHeight;renderer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix()}new ResizeObserver(resize).observe(host);resize();
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');let px=0,py=0,visible=true;host.addEventListener('pointermove',e=>{const r=host.getBoundingClientRect();px=((e.clientX-r.left)/r.width-.5)*.16;py=((e.clientY-r.top)/r.height-.5)*.1});host.addEventListener('pointerleave',()=>{px=py=0});new IntersectionObserver(es=>{visible=es[0].isIntersecting}).observe(host);let frame=0;
+function tick(t){frame=requestAnimationFrame(tick);if(!visible||document.hidden)return;group.rotation.y=reduce.matches?0:Math.sin(t*.0003)*.11+px;group.rotation.x=reduce.matches?0:py;a.position.y=.15+(reduce.matches?0:Math.sin(t*.0007)*.055);b.position.y=-.39+(reduce.matches?0:Math.sin(t*.0007+1)*.045);renderer.render(scene,camera)}tick(0);addEventListener('pagehide',()=>{cancelAnimationFrame(frame);renderer.dispose();env.dispose();pmrem.dispose()},{once:true});
+}catch(e){console.warn('نمای ساده شیشه‌ای فعال شد؛ WebGL در دسترس نیست.',e)}
