@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "name": "Vazirmatn",
+    "fa": "وزیرمتن",
+    "kind": "ساده",
+    "hand": false,
+    "file": "files/vazirmatn.woff2",
+    "source": "https://fonts.google.com/specimen/Vazirmatn",
+    "size": 25500
+  },
+  {
+    "id": 2,
+    "name": "Shabnam",
+    "fa": "شبنم",
+    "kind": "ساده",
+    "hand": false,
+    "file": "files/shabnam.woff2",
+    "source": "https://github.com/rastikerdar/shabnam-font",
+    "size": 35824
+  },
+  {
+    "id": 3,
+    "name": "Sahel",
+    "fa": "ساحل",
+    "kind": "ساده",
+    "hand": false,
+    "file": "files/sahel.woff2",
+    "source": "https://github.com/rastikerdar/sahel-font",
+    "size": 35472
+  },
+  {
+    "id": 4,
+    "name": "Samim",
+    "fa": "صمیم",
+    "kind": "ساده",
+    "hand": false,
+    "file": "files/samim.woff2",
+    "source": "https://github.com/rastikerdar/samim-font",
+    "size": 36564
+  },
+  {
+    "id": 5,
+    "name": "Tanha",
+    "fa": "تنها",
+    "kind": "ساده",
+    "hand": false,
+    "file": "files/tanha.woff2",
+    "source": "https://github.com/rastikerdar/tanha-font",
+    "size": 37400
+  },
+  {
+    "id": 6,
+    "name": "Gandom",
+    "fa": "گندم",
+    "kind": "متنی",
+    "hand": false,
+    "file": "files/gandom.woff2",
+    "source": "https://github.com/rastikerdar/gandom-font",
+    "size": 45248
+  },
+  {
+    "id": 7,
+    "name": "Parastoo",
+    "fa": "پرستو",
+    "kind": "متنی",
+    "hand": false,
+    "file": "files/parastoo.woff2",
+    "source": "https://github.com/rastikerdar/parastoo-font",
+    "size": 45584
+  },
+  {
+    "id": 8,
+    "name": "Nahid",
+    "fa": "ناهید",
+    "kind": "متنی",
+    "hand": false,
+    "file": "files/nahid.woff2",
+    "source": "https://github.com/rastikerdar/nahid-font",
+    "size": 38264
+  },
+  {
+    "id": 9,
+    "name": "Estedad",
+    "fa": "استعداد",
+    "kind": "هندسی",
+    "hand": false,
+    "file": "files/estedad.woff2",
+    "source": "https://fonts.google.com/specimen/Estedad",
+    "size": 26512
+  },
+  {
+    "id": 10,
+    "name": "Mikhak",
+    "fa": "میخک",
+    "kind": "هندسی",
+    "hand": false,
+    "file": "files/mikhak.woff2",
+    "source": "https://github.com/aminabedi68/Mikhak",
+    "size": 35452
+  },
+  {
+    "id": 11,
+    "name": "Noto Sans Arabic",
+    "fa": "نوتو سنس عربی",
+    "kind": "ساده",
+    "hand": false,
+    "file": "files/notosansarabic.woff2",
+    "source": "https://fonts.google.com/specimen/Noto+Sans+Arabic",
+    "size": 28100
+  },
+  {
+    "id": 12,
+    "name": "Cairo",
+    "fa": "قاهره",
+    "kind": "هندسی",
+    "hand": false,
+    "file": "files/cairo.woff2",
+    "source": "https://fonts.google.com/specimen/Cairo",
+    "size": 19348
+  },
+  {
+    "id": 13,
+    "name": "Alexandria",
+    "fa": "اسکندریه",
+    "kind": "هندسی",
+    "hand": false,
+    "file": "files/alexandria.woff2",
+    "source": "https://fonts.google.com/specimen/Alexandria",
+    "size": 16596
+  },
+  {
+    "id": 14,
+    "name": "Almarai",
+    "fa": "المراعی",
+    "kind": "ساده",
+    "hand": false,
+    "file": "files/almarai.woff2",
+    "source": "https://fonts.google.com/specimen/Almarai",
+    "size": 33772
+  },
+  {
+    "id": 15,
+    "name": "Mada",
+    "fa": "مدی",
+    "kind": "ساده",
+    "hand": false,
+    "file": "files/mada.woff2",
+    "source": "https://fonts.google.com/specimen/Mada",
+    "size": 17312
+  },
+  {
+    "id": 16,
+    "name": "IBM Plex Sans Arabic",
+    "fa": "آی‌بی‌ام پلکس عربی",
+    "kind": "ساده",
+    "hand": false,
+    "file": "files/ibmplexsansarabic.woff2",
+    "source": "https://fonts.google.com/specimen/IBM+Plex+Sans+Arabic",
+    "size": 40296
+  },
+  {
+    "id": 17,
+    "name": "Beiruti",
+    "fa": "بیروتی",
+    "kind": "ساده",
+    "hand": false,
+    "file": "files/beiruti.woff2",
+    "source": "https://fonts.google.com/specimen/Beiruti",
+    "size": 27932
+  },
+  {
+    "id": 18,
+    "name": "Zain",
+    "fa": "زین",
+    "kind": "متنی",
+    "hand": false,
+    "file": "files/zain.woff2",
+    "source": "https://fonts.google.com/specimen/Zain",
+    "size": 37988
+  },
+  {
+    "id": 19,
+    "name": "Changa",
+    "fa": "چانگا",
+    "kind": "هندسی",
+    "hand": false,
+    "file": "files/changa.woff2",
+    "source": "https://fonts.google.com/specimen/Changa",
+    "size": 13576
+  },
+  {
+    "id": 20,
+    "name": "El Messiri",
+    "fa": "المسیری",
+    "kind": "تیتر",
+    "hand": false,
+    "file": "files/elmessiri.woff2",
+    "source": "https://fonts.google.com/specimen/El+Messiri",
+    "size": 17344
+  },
+  {
+    "id": 21,
+    "name": "Baloo Bhaijaan 2",
+    "fa": "بالو بهاجان ۲",
+    "kind": "گرد",
+    "hand": false,
+    "file": "files/baloobhaijaan2.woff2",
+    "source": "https://fonts.google.com/specimen/Baloo+Bhaijaan+2",
+    "size": 30136
+  },
+  {
+    "id": 22,
+    "name": "Kufam",
+    "fa": "کوفم",
+    "kind": "هندسی",
+    "hand": false,
+    "file": "files/kufam.woff2",
+    "source": "https://fonts.google.com/specimen/Kufam",
+    "size": 39912
+  },
+  {
+    "id": 23,
+    "name": "Fustat",
+    "fa": "فسطاط",
+    "kind": "ساده",
+    "hand": false,
+    "file": "files/fustat.woff2",
+    "source": "https://fonts.google.com/specimen/Fustat",
+    "size": 18892
+  },
+  {
+    "id": 24,
+    "name": "Noto Kufi Arabic",
+    "fa": "نوتو کوفی عربی",
+    "kind": "کوفی",
+    "hand": false,
+    "file": "files/notokufiarabic.woff2",
+    "source": "https://fonts.google.com/specimen/Noto+Kufi+Arabic",
+    "size": 23972
+  },
+  {
+    "id": 25,
+    "name": "Reem Kufi",
+    "fa": "ریم کوفی",
+    "kind": "کوفی",
+    "hand": false,
+    "file": "files/reemkufi.woff2",
+    "source": "https://fonts.google.com/specimen/Reem+Kufi",
+    "size": 13796
+  },
+  {
+    "id": 26,
+    "name": "Lalezar",
+    "fa": "لاله‌زار",
+    "kind": "تیتر",
+    "hand": false,
+    "file": "files/lalezar.woff2",
+    "source": "https://fonts.google.com/specimen/Lalezar",
+    "size": 44412
+  },
+  {
+    "id": 27,
+    "name": "Jomhuria",
+    "fa": "جمهوریه",
+    "kind": "تیتر",
+    "hand": false,
+    "file": "files/jomhuria.woff2",
+    "source": "https://fonts.google.com/specimen/Jomhuria",
+    "size": 37412
+  },
+  {
+    "id": 28,
+    "name": "Rakkas",
+    "fa": "رقاص",
+    "kind": "نمایشی",
+    "hand": false,
+    "file": "files/rakkas.woff2",
+    "source": "https://fonts.google.com/specimen/Rakkas",
+    "size": 33720
+  },
+  {
+    "id": 29,
+    "name": "Qahiri",
+    "fa": "قاهری",
+    "kind": "نمایشی",
+    "hand": false,
+    "file": "files/qahiri.woff2",
+    "source": "https://fonts.google.com/specimen/Qahiri",
+    "size": 8284
+  },
+  {
+    "id": 30,
+    "name": "Oi",
+    "fa": "اُی",
+    "kind": "نمایشی",
+    "hand": false,
+    "file": "files/oi.woff2",
+    "source": "https://fonts.google.com/specimen/Oi",
+    "size": 30040
+  },
+  {
+    "id": 31,
+    "name": "Handjet",
+    "fa": "هندجت",
+    "kind": "نقطه‌ای",
+    "hand": false,
+    "file": "files/handjet.woff2",
+    "source": "https://fonts.google.com/specimen/Handjet",
+    "size": 9404
+  },
+  {
+    "id": 32,
+    "name": "Amiri",
+    "fa": "امیری",
+    "kind": "نسخ",
+    "hand": false,
+    "file": "files/amiri.woff2",
+    "source": "https://fonts.google.com/specimen/Amiri",
+    "size": 87676
+  },
+  {
+    "id": 33,
+    "name": "Scheherazade New",
+    "fa": "شهرزاد نو",
+    "kind": "نسخ",
+    "hand": false,
+    "file": "files/scheherazadenew.woff2",
+    "source": "https://fonts.google.com/specimen/Scheherazade+New",
+    "size": 49840
+  },
+  {
+    "id": 34,
+    "name": "Markazi Text",
+    "fa": "مرکزی",
+    "kind": "متنی",
+    "hand": false,
+    "file": "files/markazitext.woff2",
+    "source": "https://fonts.google.com/specimen/Markazi+Text",
+    "size": 28168
+  },
+  {
+    "id": 35,
+    "name": "Lateef",
+    "fa": "لطیف",
+    "kind": "متنی",
+    "hand": false,
+    "file": "files/lateef.woff2",
+    "source": "https://fonts.google.com/specimen/Lateef",
+    "size": 38960
+  },
+  {
+    "id": 36,
+    "name": "Lemonada",
+    "fa": "لیمونادا",
+    "kind": "دست‌نویس",
+    "hand": true,
+    "file": "files/lemonada.woff2",
+    "source": "https://fonts.google.com/specimen/Lemonada",
+    "size": 20944
+  },
+  {
+    "id": 37,
+    "name": "Aref Ruqaa",
+    "fa": "عارف رقعه",
+    "kind": "دست‌نویس",
+    "hand": true,
+    "file": "files/arefruqaa.woff2",
+    "source": "https://fonts.google.com/specimen/Aref+Ruqaa",
+    "size": 47008
+  },
+  {
+    "id": 38,
+    "name": "Gulzar",
+    "fa": "گلزار",
+    "kind": "دست‌نویس",
+    "hand": true,
+    "file": "files/gulzar.woff2",
+    "source": "https://fonts.google.com/specimen/Gulzar",
+    "size": 216592
+  },
+  {
+    "id": 39,
+    "name": "Noto Nastaliq Urdu",
+    "fa": "نوتو نستعلیق",
+    "kind": "دست‌نویس",
+    "hand": true,
+    "file": "files/notonastaliqurdu.woff2",
+    "source": "https://fonts.google.com/specimen/Noto+Nastaliq+Urdu",
+    "size": 141268
+  },
+  {
+    "id": 40,
+    "name": "Playpen Sans Arabic",
+    "fa": "پلی‌پن عربی",
+    "kind": "دست‌نویس",
+    "hand": true,
+    "file": "files/playpensansarabic.woff2",
+    "source": "https://fonts.google.com/specimen/Playpen+Sans+Arabic",
+    "size": 100224
+  }
+]
